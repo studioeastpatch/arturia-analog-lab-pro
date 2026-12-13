@@ -66,3 +66,4 @@ Yes, it loads as VST, VST3, and AAX alongside the standalone app. The same prese
 Arturia, Analog Lab, and V Collection are trademarks of Arturia. This page is an unofficial quick-start reference and is not affiliated with or endorsed by Arturia.
 
 <!-- m:e8beff3d3f -->
+
